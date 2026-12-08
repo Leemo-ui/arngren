@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arngren redesign prototype</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap top">
+  <h1>Arngren.net</h1>
+  <input id="search" type="search" placeholder="Search products" aria-label="Search products">
+  <button id="open" aria-controls="panel">♿ <span data-t="Accessibility">Accessibility</span></button>
+  <select id="lang" aria-label="Language"><option value="en">English</option><option value="no">Norsk</option><option value="sw">Kiswahili</option></select>
+  <button id="theme" data-t="Dark mode">Dark mode</button>
+</div></header>
+<main class="wrap">
+  <div class="hero" data-t="Electric vehicles, gadgets and toys">Electric vehicles, gadgets and toys</div>
+  <nav id="cats" aria-label="Categories"></nav>
+  <div class="bar">
+    <strong id="count" aria-live="polite"></strong>
+    <label><span data-t="Sort by">Sort by</span> <select id="sort"><option value="" data-t="Featured">Featured</option><option value="1" data-t="Price: low to high">Price: low to high</option><option value="-1" data-t="Price: high to low">Price: high to low</option></select></label>
+  </div>
+  <div id="grid"></div>
+</main>
+<dialog id="box"><h2 id="dName"></h2><p id="dInfo"></p><p class="price" id="dPrice"></p>
+<p><span data-t="To order, call or email:">To order, call or email:</span> <a href="tel:+4722149166">+47 22149166</a> <a href="mailto:frithjof@arngren.net">frithjof@arngren.net</a>.</p>
+<form method="dialog"><button data-t="Close">Close</button></form></dialog>
+<footer><div class="wrap">Contact: +47 22149166, mobile +47 92060873 (Mon–Fri 09–17). Student redesign prototype, not the official shop.</div></footer>
+<aside id="panel" aria-label="Accessibility" hidden><button id="close" data-t="Close">Close</button><label><span data-t="Text size">Text size</span><select id="size"><option value="100" data-t="Normal">Normal</option><option value="120" data-t="Large">Large</option><option value="145" data-t="Extra large">Extra large</option></select></label><label><span data-t="Line spacing">Line spacing</span><select id="lh"><option value="1.5" data-t="Normal">Normal</option><option value="2" data-t="Wide">Wide</option></select></label><label><span data-t="Align text">Align text</span><select id="al"><option value="" data-t="Default">Default</option><option value="left" data-t="Left">Left</option><option value="center" data-t="Centre">Centre</option><option value="right" data-t="Right">Right</option></select></label><label><span data-t="Bold text">Bold text</span><input type="checkbox" id="bold"></label><label><span data-t="High contrast">High contrast</span><input type="checkbox" id="high"></label><label><span data-t="Colour mode">Colour mode</span><select id="color"><option value="" data-t="Default">Default</option><option value="grayscale(1)" data-t="Grayscale">Grayscale</option><option value="saturate(.4)" data-t="Low saturation">Low saturation</option><option value="saturate(2)" data-t="High saturation">High saturation</option><option value="invert(1) hue-rotate(180deg)" data-t="Inverted">Inverted</option></select></label><label><span data-t="List layout">List layout</span><input type="checkbox" id="list"></label><label><span data-t="Reading guide">Reading guide</span><input type="checkbox" id="guide_on"></label><label><span data-t="Underline links and buttons">Underline links and buttons</span><input type="checkbox" id="links"></label><label><span data-t="Stop animations">Stop animations</span><input type="checkbox" id="still"></label><label><span data-t="Hide images">Hide images</span><input type="checkbox" id="noimg"></label><button id="reset" data-t="Reset all">Reset all</button></aside><div id="guide"></div>
+<script src="script.js"></script>
+</body>
+</html>
