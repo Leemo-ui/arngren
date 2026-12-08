@@ -46,3 +46,5 @@ body{background:linear-gradient(160deg,#ffe3cc,#e2f4ea 45%,#d6e9ff) fixed;min-he
 [data-theme=dark] body{background:linear-gradient(160deg,#2a1d2e,#10261d 45%,#10203a) fixed}
 :root[data-contrast=high] body{background:#000}
 .hero{background:linear-gradient(110deg,#a8431c,#8a2f6b 55%,#1f4f9a);padding:36px 28px;font-size:1.8rem;font-weight:bold}
+
+img.pic{font-size:1rem}
